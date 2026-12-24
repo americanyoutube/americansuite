@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080f1e"><title>Практический урок — American Youtube</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head><body class="lesson-page">
+<header class="header"><div class="wrap nav">
+  <a class="brand" href="index.html" aria-label="American Youtube — главная"><img src="logo.png" alt=""><span>American Youtube</span></a>
+  <a class="back" href="index.html#program">К программе</a>
+</div></header>
+<main>
+<div class="lesson-hero" id="lesson-hero">
+  <div class="wrap"><div><span class="lesson-label"><span id="lesson-kind">Практический урок</span> <span id="lesson-number"></span></span><h1 id="lesson-title"></h1></div><div id="lesson-medal"></div></div>
+</div>
+</div>
+<div class="wrap lesson-layout">
+  <aside class="lesson-sidebar"><nav id="lesson-nav" aria-label="Уроки"></nav></aside>
+  <article class="lesson-content">
+    <div id="lesson-toc"></div>
+    <div id="lesson-article"></div>
+    <div id="practice-tasks" hidden><div class="task-label">Практические задания</div><ul id="modal-list"></ul><span id="task-progress"></span></div>
+    <section id="homework">
+  <h2>Домашнее задание: найди подходящий канал</h2>
+  <p>Найди YouTube-канал в интересующей тебя нише. Проверь последние ролики и отправь ссылку на канал.</p>
+  <details class="rubric"><summary>Что проверяем</summary>
+    <ul><li>Для канала с 10 роликами ориентир — 7 из 10 последних роликов имеют не менее чем вдвое больше просмотров, чем подписчиков у канала.</li>
+    <li>Особенно интересны каналы до 5 000 подписчиков.</li>
+    <li>Свежие публикации за 14 дней помогают оценить актуальность. Для нового канала может быть меньше 10 роликов.</li>
+    <li>Монетизацию и перспективность всей ниши нужно проверить отдельно на других каналах.</li></ul>
+  </details>
+  <form id="homework-form">
+    <label>Ссылка на YouTube-канал<input name="channel" type="url" required maxlength="500" placeholder="https://www.youtube.com/@channel"></label>
+    <small>При проверке сервер запросит публичные данные YouTube и передаст их в Google Gemini для ИИ-отзыва.</small>
+    <button class="primary" id="review-button" type="submit" disabled>Проверить канал</button>
+    <div id="review-status" role="status"></div>
+  </form>
+  <div id="review-result" aria-live="polite" hidden></div>
+  <p id="review-offline" class="review-offline" hidden>Автоматическая проверка канала пока недоступна. Проверьте найденный канал сами по списку выше.</p>
+</section>
+    <button type="button" id="done-button"></button>
+    <div class="lesson-pagination"><a class="nav-cta" id="prev-lesson"></a><a class="primary" id="next-lesson"></a></div>
+  </article>
+</div>
+</main>
+<footer><div class="wrap footer-content"><a href="index.html">American Youtube, Creator Academy</a><div>
+<a href="https://t.me/americanyoutuber" target="_blank" rel="noopener noreferrer">Автор</a>
+<a href="https://t.me/youtubebirge" target="_blank" rel="noopener noreferrer">Биржа</a>
+<a href="https://t.me/+NxQF9tp0m3kzZDAy" target="_blank" rel="noopener noreferrer">Открытый чат</a>
+</div></div></footer>
+<script src="youtube-rules.js"></script><script src="lessons.js"></script><script src="blocks.js"></script><script src="lesson.js"></script><script src="lesson-extras.js"></script>
+</body></html>
