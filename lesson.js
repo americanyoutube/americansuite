@@ -287,7 +287,6 @@ channelInput.addEventListener("input", () => {
 });
 function reviewUnavailable() {
   homeworkForm.hidden = true; reviewResult.hidden = true;
-  document.querySelector("#review-offline").hidden = false;
 }
 async function checkConnection() {
   if (!["http:", "https:"].includes(location.protocol)) { reviewUnavailable(); return; }
@@ -295,6 +294,7 @@ async function checkConnection() {
     const response = await fetch("/api/status");
     if (!response.ok) throw Error();
     const status = await response.json();
+    homeworkForm.hidden = false;
     reviewButton.disabled = !status.youtubeConfigured;
     reviewStatus.textContent = !status.youtubeConfigured ? "На сервере не настроен ключ YouTube Data API." :
       status.aiConfigured ? "Готово к проверке данных и получению ИИ-отзыва Gemini." : "Доступна проверка данных YouTube. Для ИИ-отзыва нужен ключ Gemini.";

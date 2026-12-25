@@ -20,7 +20,7 @@
     <div id="lesson-toc"></div>
     <div id="lesson-article"></div>
     <div id="practice-tasks" hidden><div class="task-label">Практические задания</div><ul id="modal-list"></ul><span id="task-progress"></span></div>
-    <section id="homework">
+    <section id="homework" hidden>
   <h2>Домашнее задание: найди подходящий канал</h2>
   <p>Найди YouTube-канал в интересующей тебя нише. Проверь последние ролики и отправь ссылку на канал.</p>
   <details class="rubric"><summary>Что проверяем</summary>
@@ -29,14 +29,13 @@
     <li>Свежие публикации за 14 дней помогают оценить актуальность. Для нового канала может быть меньше 10 роликов.</li>
     <li>Монетизацию и перспективность всей ниши нужно проверить отдельно на других каналах.</li></ul>
   </details>
-  <form id="homework-form">
+  <form id="homework-form" hidden>
     <label>Ссылка на YouTube-канал<input name="channel" type="url" required maxlength="500" placeholder="https://www.youtube.com/@channel"></label>
     <small>При проверке сервер запросит публичные данные YouTube и передаст их в Google Gemini для ИИ-отзыва.</small>
     <button class="primary" id="review-button" type="submit" disabled>Проверить канал</button>
     <div id="review-status" role="status"></div>
   </form>
   <div id="review-result" aria-live="polite" hidden></div>
-  <p id="review-offline" class="review-offline" hidden>Автоматическая проверка канала пока недоступна. Проверьте найденный канал сами по списку выше.</p>
 </section>
     <button type="button" id="done-button"></button>
     <div class="lesson-pagination"><a class="nav-cta" id="prev-lesson"></a><a class="primary" id="next-lesson"></a></div>

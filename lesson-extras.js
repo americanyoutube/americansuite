@@ -15,7 +15,7 @@
     medal.classList.toggle("on",on); medal.classList.toggle("hit",on && fresh);
   }
   button.hidden = Boolean(lesson.pending);
-  button.addEventListener("click", () => { const on = !doneBlocks()[id]; setDone(id,on); paint(on); if (on) hero.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth",block:"end"}); });
+  button.addEventListener("click", () => { const on = !doneBlocks()[id]; setDone(id,on); paint(on); if (on) { hero.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth",block:"end"}); setTimeout(() => document.querySelector("#next-lesson").click(), 700); } });
   paint(false);
   const toc = [...document.querySelectorAll(".lesson-toc a")], seen = new Map(toc.map(a => [document.getElementById(a.getAttribute("href").slice(1)),a]));
   const watch = new IntersectionObserver(items => items.forEach(e => {
